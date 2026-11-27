@@ -4,6 +4,8 @@ Node MySQL DB Operations — CRUD (Create, Read, Update, Delete), Pagination, an
 
 This module provides a structured way to interact with a MySQL database using the [mysql2/promise](https://www.npmjs.com/package/mysql2) library for asynchronous operations. It includes methods for performing CRUD operations, dynamically building queries with conditional filters, and supporting pagination. Error handling ensures issues during database interactions are logged.
 
+Source: [github.com/poluru-labs/node-dboperations-mysql](https://github.com/poluru-labs/node-dboperations-mysql).
+
 ## Author
 
 **Subrahmanyam Poluru**
@@ -260,6 +262,26 @@ try {
 | --- | --- |
 | [`example.js`](./example.js) | Standalone CRUD script |
 | [`example-with-express.js`](./example-with-express.js) | Express routes for users |
+
+## TypeScript
+
+A typed port of the same CRUD, filter, and pagination API lives in [`typescript/`](typescript/). See [`typescript/README.md`](typescript/README.md).
+
+```bash
+cd typescript
+npm install
+npm run build
+```
+
+Committed examples under `typescript/src/examples/`:
+
+| File | Description |
+| --- | --- |
+| `basic-crud.ts` | Insert, read, update, delete |
+| `pagination-and-ordering.ts` | Paging and sort |
+| `raw-query.ts` | Custom SQL |
+| `transaction.ts` | Related writes in a transaction |
+| `express-example.ts` | Express API around `DbOperations` |
 
 ## License
 
